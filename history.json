@@ -1,0 +1,21 @@
+[
+  {
+    "id": "20260627-220301",
+    "timestamp": "2026-06-27T22:03:01",
+    "operation": "all",
+    "moves": [
+      {
+        "src": "/Users/bae/Downloads/Applications/VSCode-darwin-arm64.dmg",
+        "dst": "/Users/bae/Downloads/Applications/2026-06/VSCode-darwin-arm64.dmg"
+      },
+      {
+        "src": "/Users/bae/Downloads/Applications/VSCode-darwin-arm64 (1).dmg",
+        "dst": "/Users/bae/Downloads/Applications/2026-06/VSCode-darwin-arm64 (1).dmg"
+      },
+      {
+        "src": "/Users/bae/Downloads/Documents/사진분석_최근1개월.xlsx",
+        "dst": "/Users/bae/Downloads/Documents/2026-06/사진분석_최근1개월.xlsx"
+      }
+    ]
+  }
+]
